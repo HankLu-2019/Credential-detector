@@ -1,0 +1,25 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# node
+node_modules/
+dist/
+.cache/
+
+# editor / OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# gstack
+.gstack/
+.claude/
